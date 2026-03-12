@@ -77,11 +77,6 @@ Python based result management system.
 
 ---
 
-# 🐍 Contribution Snake
-
-![snake gif](https://github.com/Prashantp070/Prashantp070/blob/output/github-contribution-grid-snake.svg)
-
----
 
 # 🌐 Connect With Me
 
