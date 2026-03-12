@@ -68,15 +68,6 @@ Solving Coding Problems
 
 ---
 
-# 📈 GitHub Activity Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Prashantp070&theme=tokyo-night"/>
-
-</div>
-
----
 
 # 🚀 Featured Projects
 
